@@ -6,13 +6,13 @@ Everyday Resilience helps ordinary people get ready for things like power cuts, 
 
 ## How this started
 
-There's been a lot of talk about AI and cyberattacks lately. People were asking, "Is this real? Should I be worried? Should I be doing something? What should I be doing?"
+Because I work in AI, people have been asking me, "Is this real? Should I be worried? Should I be doing something? What should I be doing?"
 
-It came up over dinner one night. Someone in their 20s asked, "Should I be telling my friends about this?" The answer was yes. The next question was, "Well, what do I tell them to do?"
+Then it came up at the dinner table. A student asked, "Should I be telling my friends about this? What do I tell them to do?"
 
-The first idea was, "Just send them to the City of Toronto website." But this needed more context. It's a serious subject, and the aim is to help people feel calmer and know what to do, not to frighten them.
+My first thought was to send them to the City of Toronto website. But I felt it needed more context, without frightening anyone. So I made this, to help the students and the people I know who were asking me.
 
-So this was built, with the help of two AI systems. The information comes from more than 250 public sources, most of them government pages. Almost every piece names its sources, so you can check it yourself. In many places we added a caution or our own reading of a page, and the files say where.
+It was built with the help of two AI systems. The information comes from more than 250 public sources, most of them government pages. Almost every piece names its sources, so you can check it yourself. In many places we added a caution or our own reading of a page, and the files say where.
 
 ## Good to know
 
