@@ -10,7 +10,9 @@ Lately the media, AI influencers and tech execs have been talking about AI, cybe
 
 It came up over dinner one night. Someone in their 20s asked, "Should I be telling my friends about this?" The answer was yes. The next question was, "Well, what do I tell them to do?"
 
-The first idea was, "Just send them to the City of Toronto website." But this needed more context. It is serious, and nobody should be left frightened or frozen. So we built this.
+The first idea was, "Just send them to the City of Toronto website." But this needed more context. It is serious, and nobody should be left frightened or frozen.
+
+So this was built, with the help of two AI systems. It draws on more than 250 public sources, most of them government pages. The two AIs checked each other's work against those sources. Each fact names where it comes from, so you can check it too.
 
 ## If you're in danger now
 
