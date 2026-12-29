@@ -12,7 +12,7 @@ It came up over dinner one night. Someone in their 20s asked, "Should I be telli
 
 The first idea was, "Just send them to the City of Toronto website." But this needed more context. It is serious, and nobody should be left frightened or frozen.
 
-So this was built, with the help of two AI systems. It draws on more than 250 public sources, most of them government pages. The two AIs checked each other's work against those sources. Each fact names where it comes from, so you can check it too.
+So this was built, with the help of two AI systems. The information comes from more than 250 public sources, most of them government pages. Almost every piece names its sources, so you can check it yourself. In many places we added a caution or our own reading of a page, and the files say where.
 
 ## If you're in danger now
 
