@@ -10,7 +10,7 @@ Disruptions are happening more often: power cuts, storms, scams, a day when the 
 
 Because I work in AI, people kept asking me, "Is this real? Should I be worried? What should I be doing?" Then it came up at the dinner table, and the question was, "Should I be telling my friends about this? What do I tell them to do?"
 
-There's good advice out there, but it's spread over many websites. I wanted one place, in plain language, that starts with what you already have and shows you what to do next. I made it for the people I love, and for anyone who's been asking the same questions.
+My first instinct was to send them to the City of Toronto website. There's good advice there, and on many other sites, but I felt people needed more context, and all of it together. I wanted one place, in plain language, that starts with what you already have and shows you what to do next. I made it for the people I love, and for anyone who's been asking the same questions.
 
 You can do one small thing today and stop there, or keep going. The point isn't to be scared. It's to know what to do.
 
