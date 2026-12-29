@@ -4,13 +4,15 @@ Everyday Resilience helps ordinary people get ready for things like power cuts, 
 
 **Only want to read it or print it?** You don't need these files. Go to [everydayresilience.ca](https://everydayresilience.ca).
 
-## How this started
+## Why I made this
 
-Because I work in AI, people have been asking me, "Is this real? Should I be worried? Should I be doing something? What should I be doing?"
+Disruptions are happening more often: power cuts, storms, scams, a day when the phones or the bank machines don't work. Now there's the news about AI and cyberattacks too.
 
-Then it came up at the dinner table. A student asked, "Should I be telling my friends about this? What do I tell them to do?"
+Because I work in AI, people kept asking me, "Is this real? Should I be worried? What should I be doing?" Then it came up at the dinner table, and the question was, "Should I be telling my friends about this? What do I tell them to do?"
 
-My first thought was to send them to the City of Toronto website. But I felt it needed more context, without frightening anyone. So I made this, to help the students and the people I know who were asking me.
+There's good advice out there, but it's spread over many websites. I wanted one place, in plain language, that starts with what you already have and shows you what to do next. I made it for the people I love, and for anyone who's been asking the same questions.
+
+You can do one small thing today and stop there, or keep going. The point isn't to be scared. It's to know what to do.
 
 It was built with the help of two AI systems. The information comes from more than 250 public sources, most of them government pages. Almost every piece names its sources, so you can check it yourself. In many places we added a caution or our own reading of a page, and the files say where.
 
