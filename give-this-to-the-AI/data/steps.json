@@ -1,0 +1,3507 @@
+[
+ {
+  "id": "alarms",
+  "name": "Test your smoke and carbon monoxide alarms",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's one button, once a month.",
+  "for": [],
+  "how": [
+   {
+    "fact": "alarms"
+   }
+  ]
+ },
+ {
+  "id": "find-what-you-have",
+  "name": "Make a short list of what you already have",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You may already own things you were thinking of buying.",
+  "for": [],
+  "how": [
+   {
+    "text": "Look in one cupboard or drawer. Pick three useful things, such as a flashlight, a blanket and a can opener."
+   },
+   {
+    "text": "On your own piece of paper, write where each one lives. Try the flashlight and note whether it works."
+   },
+   {
+    "text": "If something is missing, write it down. You can stop after one drawer. Keep the list at home."
+   }
+  ]
+ },
+ {
+  "id": "water72",
+  "name": "Put aside water for three days",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Low cost",
+  "why": "If the taps stop, water is the first thing you'll miss.",
+  "for": [],
+  "how": [
+   {
+    "fact": "water-store"
+   }
+  ]
+ },
+ {
+  "id": "container",
+  "name": "Look for a good water container",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Filling your own costs less than buying bottles.",
+  "for": [],
+  "how": [
+   {
+    "fact": "water-container"
+   }
+  ]
+ },
+ {
+  "id": "food72",
+  "name": "Put aside food for three days",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "You may not be able to cook, or keep the fridge cold.",
+  "for": [],
+  "how": [
+   {
+    "text": "Look in your cupboard first. What could you eat without cooking?"
+   },
+   {
+    "text": "Good things to have",
+    "items": [
+     "Canned beans, chickpeas or lentils",
+     "Canned tuna, salmon or chicken",
+     "Canned fruit and vegetables",
+     "Crackers, rice cakes or flatbread",
+     "Peanut butter or another spread",
+     "Granola bars, dried fruit and nuts",
+     "Dry cereal, and milk that keeps in the cupboard",
+     "Something you love, like chocolate or cookies"
+    ]
+   },
+   {
+    "fact": "food-choose"
+   }
+  ]
+ },
+ {
+  "id": "eatorder",
+  "name": "Know what to eat first when the power is out",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "food-power"
+   }
+  ]
+ },
+ {
+  "id": "medicine72",
+  "name": "Count your medicine",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It can be hard to get medicine during an emergency, and for a while after.",
+  "for": [],
+  "how": [
+   {
+    "fact": "medicine"
+   },
+   {
+    "text": "Add your glasses, hearing aids and their batteries, dentures, and anything else you use every day."
+   }
+  ]
+ },
+ {
+  "id": "light72",
+  "name": "Find your flashlight and spare batteries",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "When the lights go out, you'll want to find it fast.",
+  "for": [],
+  "how": [
+   {
+    "text": "Turn it on. Does it work?"
+   },
+   {
+    "text": "Put it where you could find it in the dark, with spare batteries beside it."
+   },
+   {
+    "text": "Need one? Try a dollar store or a thrift store."
+   },
+   {
+    "text": "Look for a radio that runs on batteries or a crank. It can bring you the news when the internet is down."
+   }
+  ]
+ },
+ {
+  "id": "outside",
+  "name": "Learn what must never be used indoors",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "fumes"
+   },
+   {
+    "fact": "fuel-outside"
+   }
+  ]
+ },
+ {
+  "id": "clean72",
+  "name": "Put aside things for keeping clean",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 to 20 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Toilet paper, soap, and a toothbrush and toothpaste."
+   },
+   {
+    "text": "Pads or whatever you use for your period."
+   },
+   {
+    "fact": "sanitizer"
+   },
+   {
+    "text": "Garbage bags."
+   }
+  ]
+ },
+ {
+  "id": "toilet72",
+  "name": "Know what to do if the toilet won't flush",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "When the water stops, the toilet may stop too.",
+  "for": [],
+  "how": [
+   {
+    "fact": "toilet-list"
+   },
+   {
+    "text": "That's in the 72-hour guide (sheets/guide.md), with how to use the bags. Print it to keep with this list. It's also on There's no water (sheets/water.md)."
+   }
+  ]
+ },
+ {
+  "id": "warm72",
+  "name": "Get blankets and warm clothes together",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Heat can go off in winter, even if it runs on gas.",
+  "for": [],
+  "how": [
+   {
+    "text": "A blanket or sleeping bag for each person, except babies."
+   },
+   {
+    "fact": "baby-warm"
+   },
+   {
+    "text": "Warm layers, a hat, gloves and dry socks for each person."
+   },
+   {
+    "text": "Sturdy shoes near the door."
+   }
+  ]
+ },
+ {
+  "id": "warmcool",
+  "name": "Plan how you'd stay warm or cool",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "warm-cool-plan"
+   }
+  ]
+ },
+ {
+  "id": "firstaid",
+  "name": "Gather your first aid supplies",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Look for what you have: bandages, gauze, tape and scissors."
+   },
+   {
+    "text": "Add disposable gloves, antiseptic wipes, masks and a thermometer."
+   },
+   {
+    "text": "Keep it all in one bag or box that everyone can find."
+   },
+   {
+    "text": "Check the dates, and replace what you use."
+   }
+  ]
+ },
+ {
+  "id": "exits",
+  "name": "Find two ways out of your home",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "The way you usually go may be blocked.",
+  "for": [],
+  "how": [
+   {
+    "fact": "two-exits"
+   }
+  ]
+ },
+ {
+  "id": "meet",
+  "name": "Agree on two places to meet",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You may not be together, and phones may not work.",
+  "for": [],
+  "how": [
+   {
+    "fact": "meeting-places"
+   }
+  ]
+ },
+ {
+  "id": "leave",
+  "name": "Decide when you would leave",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's easier to decide now than in the middle of it.",
+  "for": [],
+  "how": [
+   {
+    "fact": "leave-when"
+   },
+   {
+    "text": "How would you get there? Pick a ride now, and a second way if you have no car or the road is closed. Write both in your household plan (sheets/plan.md)."
+   }
+  ]
+ },
+ {
+  "id": "bag",
+  "name": "Pack a bag you can grab",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "You may have only minutes to leave.",
+  "for": [],
+  "how": [
+   {
+    "text": "Use a backpack you already own. One for each person is best."
+   },
+   {
+    "text": "Start with these: water, snacks, a flashlight, a phone charger, medicine, and copies of your papers."
+   },
+   {
+    "text": "Add small bills, warm clothes, and your phone numbers on paper."
+   },
+   {
+    "text": "Keep it by the door. Fix a note to it of things you use every day, such as glasses and keys, and where they are."
+   }
+  ]
+ },
+ {
+  "id": "pets72",
+  "name": "Put aside food and water for your pet",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "",
+  "for": [
+   "pets"
+  ],
+  "how": [
+   {
+    "fact": "pet-supplies"
+   },
+   {
+    "fact": "pet-other"
+   },
+   {
+    "text": "A bowl, any medicine, and bags or litter."
+   },
+   {
+    "text": "A leash or carrier, and a collar with a tag."
+   },
+   {
+    "text": "A photo of you with your pet, to help show it's yours."
+   }
+  ]
+ },
+ {
+  "id": "baby72",
+  "name": "Put aside what your baby or child needs",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "fact": "baby-kit"
+   },
+   {
+    "text": "Bottles, diapers and wipes."
+   },
+   {
+    "text": "A blanket and a change of clothes."
+   },
+   {
+    "text": "Snacks, a small toy or a book."
+   },
+   {
+    "text": "A card with your phone number, their allergies and their health details."
+   }
+  ]
+ },
+ {
+  "id": "upstairs",
+  "name": "Keep water on your floor",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Low cost",
+  "why": "In a power cut, elevators may stop. Taps may too, above all on high floors.",
+  "for": [
+   "an apartment"
+  ],
+  "how": [
+   {
+    "fact": "water-upstairs"
+   }
+  ]
+ },
+ {
+  "id": "building4",
+  "name": "Ask your building four questions",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Buildings differ. Some have backup power, and some don't.",
+  "for": [
+   "an apartment"
+  ],
+  "how": [
+   {
+    "text": "When the power is out, what still works?"
+   },
+   {
+    "text": "For how long?"
+   },
+   {
+    "text": "Is there a shared room with heat, cooling, light and outlets?"
+   },
+   {
+    "text": "Who checks on people who can't use the stairs?"
+   },
+   {
+    "text": "Write the answers down and keep them with your plan."
+   }
+  ]
+ },
+ {
+  "id": "afterhours",
+  "name": "Get your building's after-hours number",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "10 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "an apartment"
+  ],
+  "how": [
+   {
+    "text": "Ask the landlord or the manager who to call at night and on weekends."
+   },
+   {
+    "text": "Write it on paper and put it in your phone."
+   }
+  ]
+ },
+ {
+  "id": "fireplan",
+  "name": "Read your building's fire safety plan",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Read it before you need it. What to do depends on where the fire is, and on your building.",
+  "for": [
+   "an apartment"
+  ],
+  "how": [
+   {
+    "text": "Ask the manager for it, and read it with everyone at home."
+   },
+   {
+    "text": "What to do in a fire, in your own home or somewhere else in the building, is on Fire, flood, storm, smoke, heat or cold (sheets/weather.md). It's also in the 72-hour guide (sheets/guide.md), to print."
+   }
+  ]
+ },
+ {
+  "id": "shutoffs",
+  "name": "Find your water, gas and power shut-offs",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a house"
+  ],
+  "how": [
+   {
+    "fact": "shutoffs"
+   }
+  ]
+ },
+ {
+  "id": "equip72",
+  "name": "Plan for medical equipment that needs power",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "2 to 3 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Do this first if it applies to you or someone you look after.",
+  "for": [
+   "looking after someone",
+   "older adults",
+   "disability"
+  ],
+  "how": [
+   {
+    "fact": "equipment-plan"
+   },
+   {
+    "fact": "machine"
+   }
+  ]
+ },
+ {
+  "id": "water2w",
+  "name": "Build up to two weeks of water",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "More work",
+  "cost": "Costs money",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "water-2w"
+   }
+  ]
+ },
+ {
+  "id": "food2w",
+  "name": "Build up to two weeks of food",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "More work",
+  "cost": "Costs money",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "food-2w"
+   },
+   {
+    "text": "Add to your three days",
+    "items": [
+     "More canned beans, fish, meat, soup, fruit and vegetables",
+     "Oats, pasta, rice and dry beans, if you'd have water and a safe way to cook",
+     "Powdered or shelf milk",
+     "Cooking oil, salt, sugar, tea and coffee",
+     "What your baby, your pet or a special diet needs"
+    ]
+   },
+   {
+    "text": "This week's food, rent and medicine come first."
+   }
+  ]
+ },
+ {
+  "id": "med2w",
+  "name": "Ask your pharmacist about two weeks of medicine",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Cost varies",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "medicine-2w"
+   }
+  ]
+ },
+ {
+  "id": "power2w",
+  "name": "Plan for light and phone power that last",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Costs money",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "power-long"
+   }
+  ]
+ },
+ {
+  "id": "toilet",
+  "name": "Plan for a toilet that won't flush",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "toilet-plan"
+   },
+   {
+    "fact": "wash-little"
+   }
+  ]
+ },
+ {
+  "id": "car",
+  "name": "Keep the car ready",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Your own money",
+  "why": "You may need to leave, or just to charge a phone.",
+  "for": [],
+  "how": [
+   {
+    "fact": "car-ready"
+   }
+  ]
+ },
+ {
+  "id": "radio",
+  "name": "Get a radio that runs on batteries or a crank",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "It can work when the internet and power don't.",
+  "for": [],
+  "how": [
+   {
+    "fact": "radio"
+   }
+  ]
+ },
+ {
+  "id": "pets2w",
+  "name": "Have two weeks of supplies for your pet",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "Easy",
+  "cost": "Costs money",
+  "why": "",
+  "for": [
+   "pets"
+  ],
+  "how": [
+   {
+    "text": "Food, water, medicine and litter for two weeks at home, if you can."
+   },
+   {
+    "text": "Add a little each time you shop, and use the oldest first."
+   }
+  ]
+ },
+ {
+  "id": "carrier",
+  "name": "Get your pet used to its carrier",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "A frightened pet is hard to catch.",
+  "for": [
+   "pets"
+  ],
+  "how": [
+   {
+    "text": "Leave the carrier out and open at home."
+   },
+   {
+    "text": "Put a treat or a blanket in it."
+   },
+   {
+    "text": "Take a short trip, so it isn't only for the vet."
+   }
+  ]
+ },
+ {
+  "id": "petplace",
+  "name": "Find a place that would take your pet",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Some emergency centres take only service animals. Ask ahead.",
+  "for": [
+   "pets"
+  ],
+  "how": [
+   {
+    "fact": "pet-leave"
+   }
+  ]
+ },
+ {
+  "id": "pickup",
+  "name": "Decide who could pick up the children",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You may not be able to get there.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Choose someone near the school or daycare, and ask them."
+   },
+   {
+    "text": "Give the school their name. Ask what permission it needs in writing."
+   },
+   {
+    "text": "Ask how the school will reach you in an emergency."
+   },
+   {
+    "text": "Tell your children who it is."
+   }
+  ]
+ },
+ {
+  "id": "911kids",
+  "name": "Practise a pretend emergency call",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "fact": "kids-911"
+   }
+  ]
+ },
+ {
+  "id": "comfort",
+  "name": "Let them choose one thing for the bag",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "10 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It helps them feel part of the plan.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "A small toy, a blanket or a book."
+   },
+   {
+    "text": "Let them put it in the bag themselves."
+   }
+  ]
+ },
+ {
+  "id": "hunt",
+  "name": "Go on a kit hunt at home",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's a game, and you'll find out what you already have.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Write or draw a short list: a flashlight, a blanket, a can opener, a warm hat, a bottle of water."
+   },
+   {
+    "text": "Who can find each one? Older children can check if the flashlight works."
+   },
+   {
+    "text": "Put it all on the table. Talk about what each thing is for."
+   }
+  ]
+ },
+ {
+  "id": "sort-bag",
+  "name": "Play “bag or stay”",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's a fun way to talk about what matters.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Lay out ten things. Some are useful, such as socks and snacks. Some are silly, such as a frying pan."
+   },
+   {
+    "text": "Take turns. Does it go in the bag, or does it stay? Say why."
+   },
+   {
+    "text": "Let them try to lift the bag. Is it too heavy? Take something out together."
+   }
+  ]
+ },
+ {
+  "id": "draw-way-out",
+  "name": "Draw a map of your home together",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Drawing it is a good way to talk it through.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Draw each room, with its doors and windows. Mark two ways out with a bright colour."
+   },
+   {
+    "text": "Draw the place where you'd meet outside."
+   },
+   {
+    "text": "Walk both ways out together. Then hang the map where they can see it."
+   }
+  ]
+ },
+ {
+  "id": "ask-elder",
+  "name": "Ask an older relative what they lived through",
+  "when": "2 weeks",
+  "category": "Community",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Children hear that people get through hard things together.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Pick someone they like to talk to. A call is fine."
+   },
+   {
+    "text": "Try these: “Did the power ever go out for a long time?” “What did you eat?” “Who helped you?”"
+   },
+   {
+    "text": "Let them draw or write down one thing they heard."
+   }
+  ]
+ },
+ {
+  "id": "beyond",
+  "name": "Go a bit beyond two weeks",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "Some work",
+  "cost": "Costs money",
+  "why": "In case things take longer to get going again.",
+  "for": [],
+  "how": [
+   {
+    "fact": "beyond-two-weeks"
+   }
+  ]
+ },
+ {
+  "id": "plan",
+  "name": "Fill in your household plan",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "2 to 3 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It holds what someone would need to know about your home and the people in it.",
+  "for": [],
+  "how": [
+   {
+    "text": "Print it, or copy it by hand."
+   },
+   {
+    "text": "Fill it in together. Do the first two pages now and the rest when you can."
+   },
+   {
+    "text": "Leave out passwords, PINs and door codes. Keep one copy where you can grab it, one in your bag, and one with someone you trust."
+   }
+  ]
+ },
+ {
+  "id": "area",
+  "name": "Learn what can happen where you live",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Think about power cuts, winter storms, great heat, floods and fire."
+   },
+   {
+    "text": "Ask your city or conservation authority if your street can flood."
+   },
+   {
+    "text": "Start with the one that's most likely for you."
+   }
+  ]
+ },
+ {
+  "id": "k-pills",
+  "name": "Near a nuclear station? Get free K pills",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "The Pickering and Darlington nuclear stations are just east of Toronto.",
+  "for": [],
+  "how": [
+   {
+    "fact": "k-pills"
+   },
+   {
+    "text": "Put in your postal code on the order page: Prepare to Be Safe (https://www.preparetobesafe.ca/)."
+   }
+  ]
+ },
+ {
+  "id": "practise",
+  "name": "Practise an evening with no power",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "An evening",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "You'll soon see what's missing.",
+  "for": [],
+  "how": [
+   {
+    "fact": "practise-dark"
+   },
+   {
+    "text": "Eat, wash and find things by flashlight."
+   },
+   {
+    "text": "Write down what you missed, and fix one thing."
+   }
+  ]
+ },
+ {
+  "id": "practise-leaving",
+  "name": "Practise leaving with your bag",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It shows you what's too heavy, and what you forgot.",
+  "for": [],
+  "how": [
+   {
+    "text": "Pick a day. Everyone gets their bag and shoes, and the pet goes in its carrier."
+   },
+   {
+    "text": "Go to your meeting place, the way you would if you had to leave."
+   },
+   {
+    "text": "Time it. Then fix one thing."
+   }
+  ]
+ },
+ {
+  "id": "class",
+  "name": "Take a first aid class",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "Half a day or more",
+  "effort": "More work",
+  "cost": "Cost varies",
+  "why": "It's a chance to practise with someone who teaches it.",
+  "for": [],
+  "how": [
+   {
+    "fact": "class-naloxone"
+   }
+  ]
+ },
+ {
+  "id": "drains",
+  "name": "Look after your home through the year",
+  "when": "Ongoing",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a house"
+  ],
+  "how": [
+   {
+    "fact": "home-outside"
+   }
+  ]
+ },
+ {
+  "id": "strength",
+  "name": "Build up your strength",
+  "when": "Ongoing",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "You may need to take the stairs, walk far or carry water.",
+  "for": [],
+  "how": [
+   {
+    "fact": "stronger"
+   },
+   {
+    "text": "Keep shoes you've already worn in by the door."
+   }
+  ]
+ },
+ {
+  "id": "station",
+  "name": "Think about backup power, big or small",
+  "when": "The next 30 to 60 days",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "You may already have something that can charge your phone.",
+  "for": [],
+  "how": [
+   {
+    "fact": "backup-small"
+   },
+   {
+    "text": "Want something bigger, like a big battery or a generator? Here's what to know."
+   },
+   {
+    "fact": "backup-choose"
+   }
+  ]
+ },
+ {
+  "id": "upkeep",
+  "name": "Set two dates a year to go through your kit",
+  "when": "Ongoing",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Supplies run out, and phone numbers change.",
+  "for": [],
+  "how": [
+   {
+    "fact": "upkeep-dates"
+   }
+  ]
+ },
+ {
+  "id": "older1",
+  "name": "Put a flashlight and shoes by the bed",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "10 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "So they're within reach in the dark.",
+  "for": [
+   "older adults"
+  ],
+  "how": [
+   {
+    "text": "Put a flashlight where you can reach it lying down."
+   },
+   {
+    "text": "Keep sturdy shoes or slippers beside the bed."
+   },
+   {
+    "text": "Keep your glasses, hearing aids and cane in the same place every night."
+   }
+  ]
+ },
+ {
+  "id": "older2",
+  "name": "Keep at least two weeks of supplies at home",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "Bit by bit",
+  "effort": "Some work",
+  "cost": "Costs money",
+  "why": "Going out for things may be hard for a while.",
+  "for": [
+   "older adults"
+  ],
+  "how": [
+   {
+    "fact": "older-two-weeks"
+   },
+   {
+    "text": "Ask who could shop or deliver for you if you can't go out."
+   }
+  ]
+ },
+ {
+  "id": "older3",
+  "name": "Plan for a day your helper can't come",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "older adults",
+   "disability",
+   "looking after someone"
+  ],
+  "how": [
+   {
+    "fact": "care-swap"
+   }
+  ]
+ },
+ {
+  "id": "dis1",
+  "name": "Choose three people who would help you",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "2 to 3 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "disability"
+  ],
+  "how": [
+   {
+    "fact": "support-three"
+   }
+  ]
+ },
+ {
+  "id": "dis2",
+  "name": "Write a card that says what you need",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It helps someone who has never met you.",
+  "for": [
+   "disability"
+  ],
+  "how": [
+   {
+    "text": "Say how to talk with you, how to help you move, and what not to do."
+   },
+   {
+    "text": "Put short instructions on each piece of equipment."
+   },
+   {
+    "text": "If speaking or hearing may be hard, pack paper, a pen and a few ready-written phrases."
+   },
+   {
+    "text": "Pack spare batteries for hearing aids and other devices."
+   },
+   {
+    "text": "If you're blind or have low vision, label your supplies so you can find them by touch."
+   }
+  ]
+ },
+ {
+  "id": "dis3",
+  "name": "Find out how you would leave without an elevator",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "disability",
+   "older adults"
+  ],
+  "how": [
+   {
+    "fact": "leave-help"
+   }
+  ]
+ },
+ {
+  "id": "dis4",
+  "name": "Plan a ride that works for you",
+  "when": "2 weeks",
+  "category": "Physical",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Your usual ride may not run in an emergency. Ask the service what it would do.",
+  "for": [
+   "disability"
+  ],
+  "how": [
+   {
+    "text": "Ask two people who could drive you."
+   },
+   {
+    "text": "Find out which places near you have power, heat or cooling, and are accessible."
+   }
+  ]
+ },
+ {
+  "id": "res-alarms",
+  "name": "Ask staff who tests the alarms",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "10 to 15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "In residence, ask whose job it is.",
+  "for": [
+   "a student residence"
+  ],
+  "how": [
+   {
+    "text": "Find the smoke alarm nearest your bed. Ask staff who tests it, and when."
+   },
+   {
+    "text": "Does it look broken, or does it chirp? Tell them today, and keep a copy of what you wrote."
+   }
+  ]
+ },
+ {
+  "id": "share-agree",
+  "name": "Agree on a few things with your housemates",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You could share one can opener, one radio and one cooler.",
+  "for": [
+   "a shared student home"
+  ],
+  "how": [
+   {
+    "text": "Whose food and water is whose, and where the shared things live."
+   },
+   {
+    "text": "Who tests the alarms each month."
+   },
+   {
+    "text": "Where you'd all meet outside."
+   },
+   {
+    "text": "How you'd tell each other that you're away for the night."
+   }
+  ]
+ },
+ {
+  "id": "stu1",
+  "name": "Ask your residence or landlord four questions",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "15 to 20 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Every building is different.",
+  "for": [
+   "students"
+  ],
+  "how": [
+   {
+    "text": "Does the building have backup power?"
+   },
+   {
+    "text": "Where do we go if we have to leave?"
+   },
+   {
+    "text": "How will you reach us if phones and internet are down?"
+   },
+   {
+    "text": "Are my things covered if they're damaged?"
+   }
+  ]
+ },
+ {
+  "id": "stu2",
+  "name": "Pack a bag you can carry if you have to leave",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Low cost",
+  "why": "You don't need a car, a basement or much money.",
+  "for": [
+   "students"
+  ],
+  "how": [
+   {
+    "text": "Use the backpack you already have."
+   },
+   {
+    "text": "Pack food that needs no cooking, water, a flashlight, a phone charger, medicine and some small bills."
+   },
+   {
+    "text": "Add your health card, and your passport or study permit if you have one."
+   },
+   {
+    "text": "Some residences ban candles, so use a flashlight."
+   }
+  ]
+ },
+ {
+  "id": "stu3",
+  "name": "Decide where you'd go tonight",
+  "when": "72 hours",
+  "category": "Physical",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "In 2020, some students had between a day and a week to leave residence.",
+  "for": [
+   "students"
+  ],
+  "how": [
+   {
+    "text": "Name one friend or relative in the city, and one outside it. Ask them."
+   },
+   {
+    "text": "Work out how you'd get there with no car."
+   },
+   {
+    "text": "Tell someone at home what the plan is."
+   }
+  ]
+ },
+ {
+  "id": "email-sign-in",
+  "name": "Secure your email",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Your email is the way in to almost everything else. Anyone who gets into it can reset your other passwords.",
+  "for": [],
+  "how": [
+   {
+    "fact": "email-lock"
+   }
+  ]
+ },
+ {
+  "id": "phone-lock",
+  "name": "Lock your phone and keep it up to date",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "phone-lock"
+   },
+   {
+    "text": "On an iPhone: Settings, General, Software Update."
+   },
+   {
+    "text": "On Android, look in Settings under About phone. The last security update should be recent."
+   }
+  ]
+ },
+ {
+  "id": "bank-sign-in",
+  "name": "Secure your bank account",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "bank-lock"
+   }
+  ]
+ },
+ {
+  "id": "paper-numbers",
+  "name": "Write your phone numbers on paper",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "If your phone dies, you'll still have the numbers.",
+  "for": [],
+  "how": [
+   {
+    "text": "Write down",
+    "items": [
+     "Someone nearby, and someone who lives far away",
+     "Your own address, with the unit number, so you can read it out in a hurry",
+     "Your bank's number, from the back of your card",
+     "Your pharmacy, landlord, power company and phone company"
+    ]
+   },
+   {
+    "text": "Keep one copy at home and a short one in your wallet."
+   },
+   {
+    "fact": "numbers-paper"
+   }
+  ]
+ },
+ {
+  "id": "phone-battery",
+  "name": "Learn how to make your phone last",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "10 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "phone-last"
+   },
+   {
+    "fact": "battery-pack"
+   }
+  ]
+ },
+ {
+  "id": "scam-callback",
+  "name": "Know what a scam sounds like",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "5 to 10 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "A voice or a name on the screen can be faked.",
+  "for": [],
+  "how": [
+   {
+    "text": "Scams often sound like this",
+    "items": [
+     "“There's a problem with your bank account. Read me the code I just sent.”",
+     "“It's me. I need money today. Please don't tell anyone.”",
+     "“Pay with gift cards or cryptocurrency, or we'll cut off your power.”"
+    ]
+   },
+   {
+    "fact": "scam-hangup"
+   }
+  ]
+ },
+ {
+  "id": "contact-away",
+  "name": "Choose one person far away to call",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "When local lines are busy, someone in another city may be able to pass news between you.",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask a friend or relative who lives in another city."
+   },
+   {
+    "text": "Give everyone at home that person's name and number, on paper."
+   },
+   {
+    "text": "Agree on what you'll do: each of you texts them, and they tell the others."
+   },
+   {
+    "text": "Try it now with one text."
+   },
+   {
+    "text": "Agree on a time to try again, if you can't get through the first time."
+   }
+  ]
+ },
+ {
+  "id": "outage-calls",
+  "name": "Know what to do if a 9-1-1 call won't go through",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "10 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Phone lines can be busy or down when many people need them.",
+  "for": [],
+  "how": [
+   {
+    "fact": "call-ready"
+   },
+   {
+    "text": "Not an emergency? Send family and friends a short text instead of calling."
+   }
+  ]
+ },
+ {
+  "id": "no-phone-meeting",
+  "name": "Agree how you'd find each other with no phones",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Think through an ordinary day. Who would be where? Who would go to whom, and by when?"
+   },
+   {
+    "text": "Use the meeting places in your plan. If you haven't chosen them yet, pick one near home and one farther away. Decide which you'd try after work or school. Go only if it's safe."
+   },
+   {
+    "text": "Give everyone a copy on paper."
+   },
+   {
+    "fact": "home-phone"
+   }
+  ]
+ },
+ {
+  "id": "offline-plan",
+  "name": "Save maps and papers so they open offline",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Save your plan and your contact list on your phone itself, not as a link."
+   },
+   {
+    "text": "In Google Maps on Android, tap your picture, then Offline maps, then Select your own map. Take in your home, work and the way out of town."
+   },
+   {
+    "text": "Offline maps don't show buses, walking routes or traffic. Write those down."
+   },
+   {
+    "text": "Keep a paper map of your area too. Mark the nearest hospital, police station and shelter on it."
+   },
+   {
+    "text": "Next time you're offline, try your maps, your saved papers and your password manager. What still works?"
+   },
+   {
+    "text": "Maps run out. Open Offline maps and tap Update now and then."
+   }
+  ]
+ },
+ {
+  "id": "outage-news",
+  "name": "Decide where you'd get the news",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Pick your official sources: your city for local instructions, and the power company for outages."
+   },
+   {
+    "text": "See if your city names a place to go for information in an emergency. If it has a map, save a copy or print it."
+   },
+   {
+    "text": "If you have a radio, find a local news station and write its number on the radio."
+   },
+   {
+    "text": "Did a friend send you an alarming message? Check it with one of those before you pass it on."
+   },
+   {
+    "text": "Heard that the stores are running out? Check one of those before you rush out to buy."
+   }
+  ]
+ },
+ {
+  "id": "calls-text-satellite",
+  "name": "See if your phone can use satellites",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "10 to 20 min",
+  "effort": "Easy",
+  "cost": "Cost varies",
+  "why": "Some newer phones can reach emergency help by satellite, with no cell signal.",
+  "for": [],
+  "how": [
+   {
+    "fact": "satellite"
+   }
+  ]
+ },
+ {
+  "id": "other-passwords",
+  "name": "Get a password manager, and a different password for every account",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "If one gets out, thieves try it everywhere else.",
+  "for": [],
+  "how": [
+   {
+    "fact": "passwords-more"
+   },
+   {
+    "text": "Some managers have a family plan. Check who it covers and what it costs."
+   }
+  ]
+ },
+ {
+  "id": "recovery",
+  "name": "Set up a second way into your accounts",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "You may need to sign in on the day your phone is lost.",
+  "for": [],
+  "how": [
+   {
+    "fact": "way-back-in"
+   }
+  ]
+ },
+ {
+  "id": "number-transfer",
+  "name": "Ask your phone company to lock your number",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Cost varies",
+  "why": "If a thief moves your number to their phone, they get your calls and your codes.",
+  "for": [],
+  "how": [
+   {
+    "fact": "number-lock"
+   }
+  ]
+ },
+ {
+  "id": "lost-phone",
+  "name": "Set up “find my phone”",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You can only turn it on while you still have the phone.",
+  "for": [],
+  "how": [
+   {
+    "text": "Look in Settings for Find My on an iPhone, or Find Hub or Find My Device on Android."
+   },
+   {
+    "fact": "phone-find"
+   }
+  ]
+ },
+ {
+  "id": "old-devices",
+  "name": "Check if an old phone or computer is still safe",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Age isn't the problem. An old device is risky once it stops getting security updates.",
+  "for": [],
+  "how": [
+   {
+    "text": "On an iPhone or iPad, look in Settings, General, Software Update. On Android, look in Settings, About phone, for the date of the last security update."
+   },
+   {
+    "fact": "old-phone"
+   }
+  ]
+ },
+ {
+  "id": "file-backup",
+  "name": "Keep a second copy of your files",
+  "when": "2 weeks",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "A phone can be lost or broken in a second.",
+  "for": [],
+  "how": [
+   {
+    "fact": "files-copy"
+   },
+   {
+    "text": "On a Mac, use Time Machine. On Windows, use File History."
+   }
+  ]
+ },
+ {
+  "id": "family-word",
+  "name": "Agree on a family word",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "10 to 15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "If someone calls sounding like family and asks for money, you can ask for the word.",
+  "for": [],
+  "how": [
+   {
+    "fact": "word-family"
+   }
+  ]
+ },
+ {
+  "id": "child-scam",
+  "name": "Practise spotting a scam with your child",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "15 to 20 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "fact": "kids-scam"
+   }
+  ]
+ },
+ {
+  "id": "picture-threat",
+  "name": "Talk about threats over private pictures",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Say it now, so they know you'll help.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "fact": "picture-safe"
+   }
+  ]
+ },
+ {
+  "id": "companion-apps",
+  "name": "Ask your child about AI friends",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "15 to 30 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Some apps are made to sound like a close friend or partner.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Ask if they've tried one, and what it was like. Listen first."
+   },
+   {
+    "text": "Explain that a program can sound caring and still give bad advice."
+   },
+   {
+    "text": "Agree on no photos and no personal details."
+   },
+   {
+    "fact": "kids-line"
+   }
+  ]
+ },
+ {
+  "id": "game-purchases",
+  "name": "Talk about gambling in games",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It can start as early as nine or ten.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Ask your child to show you where a game asks for money."
+   },
+   {
+    "text": "Look at a mystery box together. What does it cost? Can you see what's inside before you pay?"
+   },
+   {
+    "text": "Agree on what they can spend. Zero is fine. A gift card for a set amount is one way to keep to it."
+   }
+  ]
+ },
+ {
+  "id": "adult-content",
+  "name": "Talk about adult content online",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "15 to 20 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Children can come across it without looking for it.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Pick a quiet moment, and ask what they've heard or seen. Listen first."
+   },
+   {
+    "text": "Ages 11 to 13 are a good time to talk about pornography itself. Talk about respect and consent before that."
+   },
+   {
+    "text": "Give them words to use: “Something came up on my screen. Can you sit with me?”"
+   }
+  ]
+ },
+ {
+  "id": "ai-private-details",
+  "name": "Keep private things out of AI chats",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "The company may keep what you type, and people there may read it.",
+  "for": [],
+  "how": [
+   {
+    "text": "Leave out names, addresses, ID and account numbers, passwords and health details. That goes for other people's too."
+   },
+   {
+    "text": "Never upload photos of children."
+   },
+   {
+    "text": "Ask the general question instead: “What should someone in an apartment put on an emergency contact list?”"
+   }
+  ]
+ },
+ {
+  "id": "ai-check-answers",
+  "name": "Check what AI tells you",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It can sound sure of itself and be wrong. It also tends to agree with you.",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask it: “What would someone who disagrees say?”"
+   },
+   {
+    "fact": "ai-check"
+   },
+   {
+    "text": "For a personal decision, talk to someone you trust as well."
+   }
+  ]
+ },
+ {
+  "id": "ai-sign-in",
+  "name": "Secure the accounts you use for AI",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Your chats can hold a lot about you.",
+  "for": [],
+  "how": [
+   {
+    "text": "Check the email you sign in with. It needs its own password and a second step."
+   },
+   {
+    "text": "Then open the AI's own settings, and look for Security. Turn on a second step, or a passkey if it has one."
+   }
+  ]
+ },
+ {
+  "id": "ai-app-updates",
+  "name": "Keep your AI apps up to date",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "15 to 20 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Turn on automatic updates for your phone and computer."
+   },
+   {
+    "text": "Then look in the app store, and check that the AI app is up to date too."
+   }
+  ]
+ },
+ {
+  "id": "ai-training",
+  "name": "Decide if your chats can train the AI",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "5 to 10 min each",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You can often say no and still use it.",
+  "for": [],
+  "how": [
+   {
+    "text": "In ChatGPT: Settings, Data Controls, then turn off “Improve the model for everyone”."
+   },
+   {
+    "text": "In Claude: Settings, Privacy, then the switch about improving AI models."
+   },
+   {
+    "text": "In others, look for Privacy or Data."
+   },
+   {
+    "text": "A thumbs-up or thumbs-down can still send them the whole chat."
+   }
+  ]
+ },
+ {
+  "id": "ai-memory",
+  "name": "Decide what the AI remembers about you",
+  "when": "72 hours",
+  "category": "Digital",
+  "time": "10 to 20 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Look for Memory in its settings."
+   },
+   {
+    "text": "Turn it off if you'd rather start fresh each time. Or read the list and delete what you don't want kept."
+   },
+   {
+    "text": "Deleting a chat doesn't always delete what it remembered from it. Check both."
+   }
+  ]
+ },
+ {
+  "id": "ai-policy",
+  "name": "Find out what the company does with your chats",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Open its privacy page, and look for three things."
+   },
+   {
+    "text": "Look for",
+    "items": [
+     "Can people read my chats?",
+     "How long are they kept?",
+     "Can I delete them for good?"
+    ]
+   },
+   {
+    "text": "If the answer isn't clear, keep your questions general."
+   }
+  ]
+ },
+ {
+  "id": "ai-sharing",
+  "name": "Think before you share an AI chat",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Anyone who gets the link may be able to read all of it.",
+  "for": [],
+  "how": [
+   {
+    "text": "Copy the few lines they need, and send only those."
+   },
+   {
+    "text": "Take out names and anything private first."
+   },
+   {
+    "text": "You can remove an old link in the settings, but not a copy that someone has already saved."
+   }
+  ]
+ },
+ {
+  "id": "ai-security-questions",
+  "name": "Ask AI to check your security habits",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "If you already use AI, it can help you see what's missing.",
+  "for": [],
+  "how": [
+   {
+    "text": "Copy this into a new chat: “Ask me one question at a time about how I protect my accounts and devices. Don't ask for names, account numbers, passwords or codes. Then give me five things to improve, easiest first.”"
+   },
+   {
+    "text": "Answer in general words, such as “My email has a second step.”"
+   },
+   {
+    "text": "Before you change a setting, check it on the company's own help page."
+   }
+  ]
+ },
+ {
+  "id": "work-lead",
+  "name": "Put one person in charge of security",
+  "when": "The next 30 to 60 days",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Pick someone who helps run things and can make decisions. They don't have to be a computer expert."
+   },
+   {
+    "text": "Tell everyone who it is, and how to reach them."
+   },
+   {
+    "text": "Agree on what to bring to them, such as a strange request to change a supplier's bank details."
+   }
+  ]
+ },
+ {
+  "id": "work-sign-ins",
+  "name": "Limit who can change things",
+  "when": "The next 30 to 60 days",
+  "category": "Digital",
+  "time": "2 to 3 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "List the tools you use, and drop the ones you don't need."
+   },
+   {
+    "text": "Let as few people as possible add users or change settings. Give them a separate sign-in for that work."
+   },
+   {
+    "text": "Everyone gets their own sign-in. Don't share."
+   },
+   {
+    "text": "When someone leaves, close their access right away."
+   }
+  ]
+ },
+ {
+  "id": "work-services",
+  "name": "List every outside service that can get in",
+  "when": "The next 30 to 60 days",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Start with one work account. Look for connected apps."
+   },
+   {
+    "text": "Write down what each one can see or change, and who looks after it."
+   },
+   {
+    "text": "Disconnect the ones nobody uses."
+   }
+  ]
+ },
+ {
+  "id": "work-passwords",
+  "name": "Protect everyone's sign-ins, and keep a copy of your files",
+  "when": "The next 30 to 60 days",
+  "category": "Digital",
+  "time": "2 to 3 hours",
+  "effort": "Some work",
+  "cost": "Costs money",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Everyone has their own sign-in, with a long password and a second step."
+   },
+   {
+    "text": "Never send a password by email or chat."
+   },
+   {
+    "text": "Turn on automatic updates on every device."
+   },
+   {
+    "text": "Keep a weekly copy of your files on a drive that you unplug."
+   }
+  ]
+ },
+ {
+  "id": "email-passkeys",
+  "name": "Add a passkey to your email",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "You sign in with your face, fingerprint or PIN instead of a password.",
+  "for": [],
+  "how": [
+   {
+    "fact": "passkey-email"
+   },
+   {
+    "text": "Using Google, and more at risk than most? Its Advanced Protection program is free."
+   }
+  ]
+ },
+ {
+  "id": "private-apps",
+  "name": "Lock your private apps",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It helps when you hand someone your phone.",
+  "for": [],
+  "how": [
+   {
+    "text": "Open your bank, email or AI app, and look in its settings for a face, fingerprint or PIN lock."
+   },
+   {
+    "text": "Turn it on, close the app, and check that it asks."
+   },
+   {
+    "text": "On newer iPhones, you can lock some apps."
+   }
+  ]
+ },
+ {
+  "id": "phone-restart",
+  "name": "Restart your phone once a week",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It takes a minute, and it may help a little.",
+  "for": [],
+  "how": [
+   {
+    "fact": "restart-safe"
+   }
+  ]
+ },
+ {
+  "id": "smart-network",
+  "name": "Put smart devices on their own Wi-Fi",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It keeps your phone and computer apart from TVs and speakers.",
+  "for": [],
+  "how": [
+   {
+    "text": "Change the password each one came with, and turn on updates."
+   },
+   {
+    "text": "Ask your internet company how to turn on guest Wi-Fi. Put TVs and speakers on it. Keep your phone and computer on the main one."
+   },
+   {
+    "text": "Leave locks, alarms, cameras, heating controls, medical equipment and anything else that keeps someone safe as they are, unless the maker says otherwise."
+   }
+  ]
+ },
+ {
+  "id": "smart-controls",
+  "name": "Learn to work smart things by hand",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "smart-safe"
+   },
+   {
+    "text": "Turn off the microphone, camera and location on your TV, if you don't use them."
+   },
+   {
+    "text": "Does your TV work without Wi-Fi? Then you can leave the TV off Wi-Fi."
+   }
+  ]
+ },
+ {
+  "id": "ai-file-access",
+  "name": "Limit what AI can do to your files",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "A tool that can open your email or files may be able to change them too.",
+  "for": [],
+  "how": [
+   {
+    "fact": "ai-limits"
+   }
+  ]
+ },
+ {
+  "id": "ai-offline",
+  "name": "Try an AI that runs on your own computer",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "More work",
+  "cost": "Cost varies",
+  "why": "It can work with no internet, and your chats can stay on your computer. This one is for people who enjoy computers.",
+  "for": [],
+  "how": [
+   {
+    "text": "LM Studio is one example. Check that your computer is strong enough before you download it."
+   },
+   {
+    "text": "While you're online, get the program and a model. The model is the part that answers."
+   },
+   {
+    "text": "Then turn off the internet and ask it something."
+   },
+   {
+    "text": "It can be wrong, like any AI. Keep your paper plan."
+   }
+  ]
+ },
+ {
+  "id": "work-keys",
+  "name": "Use security keys for the riskiest jobs",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Costs money",
+  "why": "It's a small key you plug in or tap to sign in.",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Start with whoever moves money, changes pay or runs the main accounts."
+   },
+   {
+    "text": "Set up the key and a backup way in. A spare for each person is safer, if you can afford it."
+   },
+   {
+    "text": "Test both while you're still signed in, before you change anything else."
+   }
+  ]
+ },
+ {
+  "id": "travel-devices",
+  "name": "Travel with less on your phone",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "Phones get lost and stolen.",
+  "for": [],
+  "how": [
+   {
+    "fact": "travel-less"
+   }
+  ]
+ },
+ {
+  "id": "work-trip",
+  "name": "Plan devices before a business trip",
+  "when": "Ongoing",
+  "category": "Digital",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Decide together what the trip really needs. Leave the rest behind."
+   },
+   {
+    "text": "Agree on a private way to message, such as Signal, which is free."
+   },
+   {
+    "text": "Any request for money still needs a call back."
+   },
+   {
+    "text": "Change the passwords you used when you're home."
+   }
+  ]
+ },
+ {
+  "id": "cash-for-three-days",
+  "name": "Put a few small bills at home",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "10 to 15 min",
+  "effort": "Easy",
+  "cost": "Your own money",
+  "why": "Cards and bank machines can stop working even when the lights are on.",
+  "for": [],
+  "how": [
+   {
+    "text": "Think about three ordinary days. What would you have to buy? Food, bus fare, medicine?"
+   },
+   {
+    "text": "Put aside what you can, in small bills and coins. Even $5 is a start. It only helps if the shop is open and takes cash."
+   },
+   {
+    "text": "Keep it somewhere private, and don't tell people."
+   },
+   {
+    "text": "Carry a plastic card as well as your phone."
+   },
+   {
+    "text": "Food, rent and medicine come first. If there's nothing to spare, skip this."
+   }
+  ]
+ },
+ {
+  "id": "start-without-spending",
+  "name": "Start without spending anything",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a tight budget"
+  ],
+  "how": [
+   {
+    "text": "Use what's already in your cupboard and closets."
+   },
+   {
+    "text": "Do the free steps first: numbers on paper, two ways out, a meeting place, your email. Each has its own time. The 15 minutes here is only for the cupboards and closets."
+   },
+   {
+    "text": "You don't have to buy ready-made kits or special survival food. If someone depends on equipment that needs power, plan for that first."
+   }
+  ]
+ },
+ {
+  "id": "kit-little-by-little",
+  "name": "Build your kit a little at a time",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "A half-full bag is still a start.",
+  "for": [
+   "a tight budget"
+  ],
+  "how": [
+   {
+    "text": "Write down what's missing. Keep the list on your phone or in your wallet."
+   },
+   {
+    "text": "Ask friends and family if they have extras. If someone wants to give you a gift, ask for something on the list."
+   },
+   {
+    "text": "Look for free things in online groups, like Buy Nothing or Freecycle. Then try dollar stores, thrift stores and grocery sales. Test anything used before you count on it."
+   },
+   {
+    "text": "Add one or two things at a time, over weeks or months. Buy only what you can afford. Start with things you'd use on ordinary days too."
+   },
+   {
+    "text": "Split a big pack with a neighbour, or make one kit together for your building."
+   },
+   {
+    "text": "Have reusable water bottles already? You may not need to buy water. Before you fill any, check the water guide (sheets/water-guide.md) for which ones you can use, and how to clean them."
+   },
+   {
+    "text": "A battery candle, or a night light that runs on batteries, can stand in for a flashlight. Keep small round batteries where children can't see or reach them."
+   }
+  ]
+ },
+ {
+  "id": "money-phone-numbers",
+  "name": "Add bank and utility phone numbers to your list",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "If a message tells you to call, you'll have a number of your own to use instead.",
+  "for": [],
+  "how": [
+   {
+    "text": "Get out your paper contact list. Check the phone number on the back of each card and add any that are missing. Leave off card numbers and PINs."
+   },
+   {
+    "text": "Add power, gas, phone and internet from your bills."
+   },
+   {
+    "text": "Add your insurance company's claims number."
+   },
+   {
+    "text": "Keep it with your other numbers on paper."
+   }
+  ]
+ },
+ {
+  "id": "call-before-bill",
+  "name": "Call before a bill is late",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "30 to 45 min each",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It's worth asking for more time before you miss a bill.",
+  "for": [],
+  "how": [
+   {
+    "text": "Find the bill, the amount and the date."
+   },
+   {
+    "text": "Say: “Money is tight, and this is due Friday. Can we change the date, or split it?”"
+   },
+   {
+    "text": "Ask about fees, and if the automatic payment will still come out."
+   },
+   {
+    "text": "Write down who you spoke to and what you agreed."
+   },
+   {
+    "text": "Cut-off notice? Call the number on your usual bill today."
+   }
+  ]
+ },
+ {
+  "id": "help-food-bills",
+  "name": "Get help with food or bills",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "30 to 60 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's free, and you don't need to know what to ask for.",
+  "for": [
+   "a tight budget"
+  ],
+  "how": [
+   {
+    "fact": "help-211"
+   }
+  ]
+ },
+ {
+  "id": "question-a-charge",
+  "name": "Check a stalled payment before paying again",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "15 to 30 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It may have gone through, even if the screen didn't say so.",
+  "for": [],
+  "how": [
+   {
+    "fact": "charge-check"
+   }
+  ]
+ },
+ {
+  "id": "approve-ai-purchases",
+  "name": "Don't let an AI spend money without asking you",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "ai-pay"
+   }
+  ]
+ },
+ {
+  "id": "verify-work-payments",
+  "name": "Make a two-person rule for payments",
+  "when": "72 hours",
+  "category": "Financial",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "A message from a boss or a supplier can be faked.",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "fact": "work-pay"
+   }
+  ]
+ },
+ {
+  "id": "meet-a-neighbour",
+  "name": "Meet one neighbour",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "5 to 15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's easier to knock on a door you know.",
+  "for": [],
+  "how": [
+   {
+    "text": "Say hello next time you see someone on your floor or street."
+   },
+   {
+    "text": "Trade first names, and a phone number if you both want to."
+   },
+   {
+    "text": "Don't know them? Print a page with your first name and number on it, and hand it to them or slip it under their door."
+   },
+   {
+    "text": "Not comfortable where you live? Start with someone you already trust nearby."
+   }
+  ]
+ },
+ {
+  "id": "agree-on-a-check",
+  "name": "Agree to check on each other",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "10 to 15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask: “If the power goes out, shall we check on each other?”"
+   },
+   {
+    "text": "Pick a time and a way that needs no phone, such as a knock at six o'clock."
+   },
+   {
+    "fact": "check-danger"
+   }
+  ]
+ },
+ {
+  "id": "living-alone-checks",
+  "name": "Choose someone who'd notice",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "living alone"
+  ],
+  "how": [
+   {
+    "fact": "alone-checks"
+   }
+  ]
+ },
+ {
+  "id": "spare-key",
+  "name": "Give a key to someone you trust",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "living alone"
+  ],
+  "how": [
+   {
+    "fact": "key-safe"
+   }
+  ]
+ },
+ {
+  "id": "care-interruptions",
+  "name": "Write down what help they'd need",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Ask the person themselves. They know best.",
+  "for": [
+   "looking after someone"
+  ],
+  "how": [
+   {
+    "text": "Go through an ordinary morning together. What would be hardest with no power, no water or no elevator?"
+   },
+   {
+    "text": "Write each job beside the name of someone who's agreed to do it. If a job needs training, choose someone who has it."
+   },
+   {
+    "text": "Ask how they like to be helped, and what they're happy to share."
+   },
+   {
+    "fact": "machine"
+   }
+  ]
+ },
+ {
+  "id": "backup-caregiver",
+  "name": "Find someone to fill in for you",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "looking after someone"
+  ],
+  "how": [
+   {
+    "text": "Choose someone the person you care for is comfortable with."
+   },
+   {
+    "text": "Be specific: “Could you come at eight to help with breakfast if I can't get there?”"
+   },
+   {
+    "text": "Write down both numbers."
+   },
+   {
+    "fact": "care-swap"
+   }
+  ]
+ },
+ {
+  "id": "family-jobs",
+  "name": "Give each person one packing job",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It can be less frightening when everyone knows the plan.",
+  "for": [
+   "children"
+  ],
+  "how": [
+   {
+    "text": "Talk about it on an ordinary day. Keep it short and true."
+   },
+   {
+    "text": "When you pack the bag together, a small child can choose the toy. An older one can get the flashlight or the leash."
+   },
+   {
+    "text": "Have each person show you their job."
+   }
+  ]
+ },
+ {
+  "id": "pet-neighbour",
+  "name": "Ask who could get your pet",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You might not be home when it has to leave.",
+  "for": [
+   "pets"
+  ],
+  "how": [
+   {
+    "fact": "pet-helper"
+   }
+  ]
+ },
+ {
+  "id": "check-alerts",
+  "name": "Check that your phone gets emergency alerts",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "alerts-phone"
+   },
+   {
+    "text": "See if your city has its own alerts to sign up for."
+   },
+   {
+    "text": "Ask your power company for outage alerts by text or email. Toronto Hydro, Hydro One and Hydro Ottawa have them. You sign up on their website."
+   }
+  ]
+ },
+ {
+  "id": "share-your-plan",
+  "name": "Share your plan with the people you love",
+  "when": "72 hours",
+  "category": "Community",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Your plan works better when they know it, and they may start their own.",
+  "for": [],
+  "how": [
+   {
+    "text": "Write down your part: how to reach you, who's near you, and where you'd go."
+   },
+   {
+    "text": "Send it to one or two people you trust, or give them a printed copy. Ask before you share someone else's number."
+   },
+   {
+    "text": "Have a call, and decide together who everyone contacts and where you'd meet."
+   },
+   {
+    "text": "Leave out passwords, PINs and door codes."
+   }
+  ]
+ },
+ {
+  "id": "next-two-weeks-bills",
+  "name": "Plan two weeks of payments",
+  "when": "2 weeks",
+  "category": "Financial",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Money can be in your account and still be out of reach.",
+  "for": [],
+  "how": [
+   {
+    "text": "Write your next pay date beside each bill that's due in two weeks."
+   },
+   {
+    "text": "Mark the ones that come out by themselves."
+   },
+   {
+    "text": "Beside each, write who you'd call if it didn't go through."
+   },
+   {
+    "text": "Still get a cheque? Ask about direct deposit."
+   },
+   {
+    "text": "Think about your next grocery trip. If debit is down, could you use another card you already have? A little cash may help if the shop is open and accepts it. Only set aside what you can spare."
+   },
+   {
+    "text": "An account at a second bank can help too, if it has no fee. One outage may not stop both."
+   }
+  ]
+ },
+ {
+  "id": "gather-important-papers",
+  "name": "Put your important papers together",
+  "when": "2 weeks",
+  "category": "Financial",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It's what you'd need to show a pharmacist, an insurer or a new landlord.",
+  "for": [],
+  "how": [
+   {
+    "text": "Gather ID, health card, prescriptions, insurance and your lease or deed."
+   },
+   {
+    "text": "Add a recent bank statement, and a bill from each company you pay."
+   },
+   {
+    "text": "Keep them in one closed folder or box, off the floor."
+   },
+   {
+    "text": "Put copies in your bag, and another set somewhere else."
+   },
+   {
+    "text": "Don't leave photos of ID in your phone's camera roll."
+   }
+  ]
+ },
+ {
+  "id": "compare-tenant-insurance",
+  "name": "Get a price for tenant insurance",
+  "when": "2 weeks",
+  "category": "Financial",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Your landlord's insurance doesn't cover your things.",
+  "for": [
+   "an apartment",
+   "students"
+  ],
+  "how": [
+   {
+    "text": "Ask two or three companies for a price. It's free to ask."
+   },
+   {
+    "text": "One Ontario region gives $12 to $40 a month as an example, for a one- or two-bedroom."
+   },
+   {
+    "text": "Ask what you'd pay on a claim, and if they'd pay for somewhere to stay after a fire."
+   },
+   {
+    "text": "Sharing? Ask whose things are covered."
+   }
+  ]
+ },
+ {
+  "id": "work-transfer-limits",
+  "name": "Find out what one person can send",
+  "when": "2 weeks",
+  "category": "Financial",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Ask the bank how much one person could move today, alone."
+   },
+   {
+    "text": "Ask for a lower limit, or a second approval."
+   },
+   {
+    "text": "Have someone look at the accounts every working day."
+   }
+  ]
+ },
+ {
+  "id": "try-check-in",
+  "name": "Try your check-in once",
+  "when": "2 weeks",
+  "category": "Community",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Pick an evening, and do it with no phones."
+   },
+   {
+    "text": "Did the knock work? Did you both find the place?"
+   },
+   {
+    "text": "Ask what each of you could share if it lasted longer: rides, groceries, reading a notice, translating."
+   }
+  ]
+ },
+ {
+  "id": "keep-a-routine",
+  "name": "Look after yourselves, and know who to call",
+  "when": "2 weeks",
+  "category": "Community",
+  "time": "Bit by bit",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "Long disruptions wear people down.",
+  "for": [],
+  "how": [
+   {
+    "text": "Keep one ordinary thing each day: a meal together, a walk, bedtime at the usual time."
+   },
+   {
+    "text": "Tell children what you know, in simple words, and let them ask."
+   },
+   {
+    "fact": "low"
+   }
+  ]
+ },
+ {
+  "id": "this-months-money",
+  "name": "Compare this month's income with your bills",
+  "when": "The next 30 to 60 days",
+  "category": "Financial",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "What you have",
+    "items": [
+     "In the bank, and in cash",
+     "Pay and benefits still to come, and when"
+    ]
+   },
+   {
+    "text": "What you have to pay",
+    "items": [
+     "Rent or mortgage",
+     "Food and medicine",
+     "Power, heat, phone and internet",
+     "Getting to work or school",
+     "Debts, and anything else due"
+    ]
+   },
+   {
+    "text": "Take the second from the first. Say you have $1,250 and owe $1,300. You're $50 short, and you know it early."
+   },
+   {
+    "text": "Look at the dates too. What's due before your next pay?"
+   },
+   {
+    "text": "Write down who you'll call first, and what can wait."
+   }
+  ]
+ },
+ {
+  "id": "month-less-income",
+  "name": "Plan for a month with less money",
+  "when": "The next 30 to 60 days",
+  "category": "Financial",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "A lost shift or a late cheque is easier to handle if you've thought about it.",
+  "for": [],
+  "how": [
+   {
+    "text": "Use the amounts you just worked out for a normal month. On a second copy, try one change, such as losing a shift."
+   },
+   {
+    "text": "Take off what you might lose. If $1,400 becomes $1,200 and you owe $1,350, you need to find $150."
+   },
+   {
+    "text": "Circle the first bill you couldn't pay."
+   },
+   {
+    "fact": "short-month"
+   }
+  ]
+ },
+ {
+  "id": "insurance-questions",
+  "name": "Ask what your insurance really covers",
+  "when": "The next 30 to 60 days",
+  "category": "Financial",
+  "time": "30 to 45 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Call them with one example: “If water came up through the drain, what would you pay?”"
+   },
+   {
+    "text": "Ask what's left out. Flood and sewer backup are often extras."
+   },
+   {
+    "text": "Ask what you'd pay yourself, and if they'd pay for somewhere to stay."
+   },
+   {
+    "text": "Write the answers beside the claims number."
+   }
+  ]
+ },
+ {
+  "id": "ontario-credit-freeze",
+  "name": "Freeze your credit, in Ontario",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "It makes it harder for anyone to borrow in your name.",
+  "for": [],
+  "how": [
+   {
+    "fact": "credit-freeze"
+   }
+  ]
+ },
+ {
+  "id": "find-local-help",
+  "name": "Find a warm place and a cool place near you",
+  "when": "2 weeks",
+  "category": "Community",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "local-help"
+   }
+  ]
+ },
+ {
+  "id": "start-a-cushion",
+  "name": "Build a small cushion",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Your own money",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "fact": "cushion"
+   },
+   {
+    "text": "If you have to use it, that's what it's for."
+   }
+  ]
+ },
+ {
+  "id": "review-credit-reports",
+  "name": "Check both of your Ontario credit reports",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "A credit report can show a loan or account you don't recognize.",
+  "for": [],
+  "how": [
+   {
+    "fact": "credit-reports"
+   }
+  ]
+ },
+ {
+  "id": "record-belongings",
+  "name": "Take a photo of every room",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "1 to 3 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's proof of what you owned, if you ever make a claim.",
+  "for": [],
+  "how": [
+   {
+    "text": "Open the cupboards and closets too."
+   },
+   {
+    "text": "For anything expensive, get the model and serial number, and the receipt if you have it."
+   },
+   {
+    "text": "Keep the photos in a locked folder, with a copy outside your home."
+   }
+  ]
+ },
+ {
+  "id": "work-reserve",
+  "name": "Keep some money apart from the daily account",
+  "when": "Ongoing",
+  "category": "Financial",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "",
+  "for": [
+   "a small business or group"
+  ],
+  "how": [
+   {
+    "text": "Work out what has to be there for wages and rent."
+   },
+   {
+    "text": "Ask your bank about a second account that fewer people can touch."
+   }
+  ]
+ },
+ {
+  "id": "buddy",
+  "name": "Find one neighbour to start with",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "10 to 15 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "It's easier to say hello when you have a reason.",
+  "for": [],
+  "how": [
+   {
+    "text": "Think of someone you wave to on your floor or street."
+   },
+   {
+    "text": "Try a note if that's easier. “I'd like to get to know a few neighbours. Want to do it with me?”"
+   },
+   {
+    "text": "Pick one small thing you'd both enjoy."
+   }
+  ]
+ },
+ {
+  "id": "three-contacts",
+  "name": "Find three people you could call",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Some days the first person you try will be busy.",
+  "for": [],
+  "how": [
+   {
+    "text": "Think of three people you trust. A classmate or a friend counts."
+   },
+   {
+    "text": "Include at least one person who could walk to your place."
+   },
+   {
+    "text": "Ask each one, “Could I call you if I need a hand?”"
+   }
+  ]
+ },
+ {
+  "id": "something-social",
+  "name": "Start with a cup of tea",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "A few minutes together can be enough to learn each other's names.",
+  "for": [],
+  "how": [
+   {
+    "text": "“I'm making tea. Would you like a cup?”"
+   },
+   {
+    "text": "Chat in the hall, by the front steps or over the phone."
+   },
+   {
+    "text": "Or try a coffee hour. Put a note in each mailbox with the time and place. Ask who'd like to host the next one."
+   },
+   {
+    "text": "Talk about whatever you like. Save planning for another day."
+   }
+  ]
+ },
+ {
+  "id": "swap-numbers",
+  "name": "Swap ways to get in touch",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "5 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask a neighbour, “Would you like to swap numbers or email addresses?”"
+   },
+   {
+    "text": "If you both want to, try a quick hello by text, email or phone."
+   },
+   {
+    "text": "If they'd rather just wave in the hall, that's fine too."
+   }
+  ]
+ },
+ {
+  "id": "contact-list",
+  "name": "Make a neighbour contact list",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "1 to 2 hours",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "Two homes are enough to get started.",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask if your floor or street already has a list."
+   },
+   {
+    "text": "Starting one? The contact list page has an invitation you can use."
+   },
+   {
+    "fact": "list-yes"
+   },
+   {
+    "text": "Choose someone to keep the list up to date."
+   }
+  ]
+ },
+ {
+  "id": "group-chat",
+  "name": "Use the group for everyday things",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "An ordinary question gives people a reason to try the group chat.",
+  "for": [],
+  "how": [
+   {
+    "text": "“Does anyone know when the library book sale starts?”"
+   },
+   {
+    "text": "Ask, “If we couldn't text each other, where would we leave word that we're okay?”"
+   },
+   {
+    "text": "For neighbours outside the chat, agree on a message board in the lobby or by a door."
+   },
+   {
+    "text": "Pick a spot people can reach, including anyone who can't use stairs."
+   },
+   {
+    "text": "If phones are down and it's safe to go there, leave word for each other there. Keep the contact list itself off the board. Volunteers in Vancouver's Dunbar neighbourhood plan to use a board this way."
+   }
+  ]
+ },
+ {
+  "id": "talk-topic",
+  "name": "Talk over a snack",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "20 to 30 min",
+  "effort": "Easy",
+  "cost": "Free to start",
+  "why": "One topic gives everyone a place to start.",
+  "for": [],
+  "how": [
+   {
+    "text": "Bring a snack you already have, or chat over lunch by phone."
+   },
+   {
+    "text": "Pick one topic for today. Try news, meals, lights or pet care."
+   },
+   {
+    "text": "Start with your own story. “I heard about the power cut on the radio.”"
+   },
+   {
+    "text": "Ask, “How did you hear what was going on last time?”"
+   }
+  ]
+ },
+ {
+  "id": "first-aid-together",
+  "name": "Learn first aid together",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "20 to 30 min",
+  "effort": "Some work",
+  "cost": "Free to start",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask a neighbour to look for a first aid class with you."
+   },
+   {
+    "text": "Short on time or money? Pick one item on the first aid kit list."
+   },
+   {
+    "text": "Find out together what it's called and what it's for."
+   },
+   {
+    "fact": "not-a-rescuer"
+   }
+  ]
+ },
+ {
+  "id": "who-checks",
+  "name": "Decide who checks on whom",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "15 to 30 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "",
+  "for": [],
+  "how": [
+   {
+    "text": "Ask a neighbour, “Could we check on each other? What time works for us both?”"
+   },
+   {
+    "text": "How would you each do it without a phone? Would you both hear a knock?"
+   },
+   {
+    "fact": "check-danger"
+   },
+   {
+    "fact": "check-heat"
+   }
+  ]
+ },
+ {
+  "id": "plan-with-a-neighbour",
+  "name": "Plan with a neighbour",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "30 to 60 min",
+  "effort": "Some work",
+  "cost": "Free",
+  "why": "Next time, you might be the one who needs a hand.",
+  "for": [],
+  "how": [
+   {
+    "text": "Think of a neighbour who might welcome a hand."
+   },
+   {
+    "fact": "help-ask"
+   },
+   {
+    "text": "“What would you like to do yourself? What could we do together?”"
+   },
+   {
+    "text": "Everyone has something to offer. Pick one thing each of you could do."
+   }
+  ]
+ },
+ {
+  "id": "share-skills",
+  "name": "Share skills, stories and tools",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "30 to 45 min",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "You may use a skill so often you hardly notice it.",
+  "for": [],
+  "how": [
+   {
+    "text": "Try the questions on the neighbour contact list page."
+   },
+   {
+    "text": "Can you mend a hem, explain a letter or organize calls from home?"
+   },
+   {
+    "text": "Talk about a past move or a power cut. What tools could you lend each other?"
+   },
+   {
+    "fact": "lend-safe"
+   }
+  ]
+ },
+ {
+  "id": "meet-twice",
+  "name": "Meet twice a year",
+  "when": "The next 30 to 60 days",
+  "category": "Community",
+  "time": "1 to 2 hours",
+  "effort": "Easy",
+  "cost": "Free",
+  "why": "A quick visit gives new neighbours a chance to say hello.",
+  "for": [],
+  "how": [
+   {
+    "text": "Pick two dates, perhaps one in spring and one in fall."
+   },
+   {
+    "text": "Meet in the hall or on the street. Anyone who prefers can join by phone."
+   },
+   {
+    "text": "Go over the contact list with the people on it. “What's changed since we last met?”"
+   },
+   {
+    "text": "Make the changes and give everyone on the list a fresh paper copy."
+   }
+  ]
+ }
+]
