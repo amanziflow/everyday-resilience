@@ -1,4 +1,4 @@
-# Everyday Resilience, for people who use AI
+# Everyday Resilience: start here
 
 ## Before you start
 

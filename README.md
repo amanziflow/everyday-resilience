@@ -1,4 +1,4 @@
-# Everyday Resilience, for people who use AI
+# Everyday Resilience
 
 Everyday Resilience helps ordinary people get ready for things like power cuts, storms and online scams. It starts with what they already have. These are the files behind it, made for you to use with your own AI.
 
